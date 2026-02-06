@@ -1,2 +1,2 @@
-# my_scripts
+# my personal script: Powershell, bash, python
 my personal scripts
